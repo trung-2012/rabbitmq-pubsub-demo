@@ -1,5 +1,9 @@
 Câu 1 : Đăng ký 1 môn: Email, Học phí, Thời khóa biểu có đều nhận được thông báo không?
 Có 
+![alt text](<Ảnh chụp màn hình 2026-12-13 210350-1.png>)
+![alt text](<Ảnh chụp màn hình 2026-12-13 210401.png>)
+![alt text](<Ảnh chụp màn hình 2026-12-13 210412.png>)
+![alt text](<Ảnh chụp màn hình 2026-12-13 210436.png>)
 Câu 2 : Nếu cả 3 chương trình cùng đọc một hàng đợi thì chuyện gì xảy ra? Vì sao?
 Khi cả 3 cùng đọc chung một hàng đợi, mỗi thông báo chỉ được giao cho 1 trong 3 chương trình theo cơ chế chia tải luân phiên (Round-robin / Competing Consumers), 2 chương trình còn lại bị mất thông tin của lượt đăng ký đó. Vì trong RabbitMQ, mỗi message nằm trong một queue chỉ được phân phối cho một consumer duy nhất xử lý và sẽ bị xóa khỏi queue ngay sau khi consumer gửi 
 Câu 3 : Tắt Học phí, đăng ký 5 môn rồi bật lại: Học phí có nhận đủ 5 không? Nếu mất thì sửa thế nào?
